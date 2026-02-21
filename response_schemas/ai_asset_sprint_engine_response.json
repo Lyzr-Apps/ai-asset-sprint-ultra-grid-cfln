@@ -1,0 +1,120 @@
+{
+  "agent_name": "AI Asset Sprint Engine",
+  "agent_id": "699a0247cd25e10941100a06",
+  "description": "A comprehensive AI-powered digital product creator that takes a keyword/topic and generates a complete ebook with cover image, plus a value enhancer bonus package. Replicates a full n8n automation pipeline in a single intelligent agent.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ebook_title": "string",
+    "title_options": [
+      "string"
+    ],
+    "title_rationale": "string",
+    "customer_pains": [
+      "string"
+    ],
+    "solutions": [
+      "string"
+    ],
+    "offer": {
+      "dream_outcome": "string",
+      "perceived_likelihood": "string",
+      "time_delay": "string",
+      "effort_sacrifice": "string",
+      "key_features": [
+        "string"
+      ]
+    },
+    "outline": [
+      {
+        "section_title": "string",
+        "bullet_points": [
+          "string"
+        ]
+      }
+    ],
+    "ebook_content": "string",
+    "bonuses": [
+      {
+        "name": "string",
+        "format": "string",
+        "benefit": "string"
+      }
+    ],
+    "oto": {
+      "name": "string",
+      "price": "number",
+      "description": "string",
+      "deliverables": [
+        "string"
+      ]
+    },
+    "workbook_outline": [
+      {
+        "section": "string",
+        "description": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "ebook_title": "The selected winning ebook title",
+    "title_options": [
+      "sample string"
+    ],
+    "title_rationale": "Why the winning title was selected",
+    "customer_pains": [
+      "sample string"
+    ],
+    "solutions": [
+      "sample string"
+    ],
+    "offer": {
+      "dream_outcome": "sample string",
+      "perceived_likelihood": "sample string",
+      "time_delay": "sample string",
+      "effort_sacrifice": "sample string",
+      "key_features": [
+        "sample string"
+      ]
+    },
+    "outline": [
+      {
+        "section_title": "sample string",
+        "bullet_points": [
+          "sample string"
+        ]
+      }
+    ],
+    "ebook_content": "The FULL ebook manuscript in markdown format (2000+ words)",
+    "bonuses": [
+      {
+        "name": "sample string",
+        "format": "sample string",
+        "benefit": "sample string"
+      }
+    ],
+    "oto": {
+      "name": "sample string",
+      "price": 0,
+      "description": "sample string",
+      "deliverables": [
+        "sample string"
+      ]
+    },
+    "workbook_outline": [
+      {
+        "section": "sample string",
+        "description": "sample string"
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

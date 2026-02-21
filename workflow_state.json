@@ -1,0 +1,15 @@
+{
+  "agents": [
+    {
+      "agent_id": "699a0247cd25e10941100a06",
+      "name": "AI Asset Sprint Engine",
+      "node_id": "asset_sprint_agent",
+      "type": "image",
+      "image_output_config": {
+        "model": "dall-e-3"
+      }
+    }
+  ],
+  "rag_ids": [],
+  "schedules": []
+}
